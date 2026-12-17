@@ -9,8 +9,8 @@ Repo `Japes-dev/stalker2-zone-bunker`, Zone Kit plugin `ZoneBunker` (`/ZoneBunke
 harness on 2026-12-17.
 
 ## Current state (one line per checkpoint / release: date, what changed, what the tester confirmed in game)
-- 2026-12-17: repo created. Next: the tester picks `ZoneBunker` in the editor's toolbar mod selector once
-  (GameFeatureData), then kit research for PLAN.md.
+- 2026-12-17: tester selected `ZoneBunker` in the Zone Kit; the editor-generated GameFeatureData was saved
+  and mirrored to `zonekit/ZoneBunker/Content/ZoneBunker.uasset`. Next: kit research for PLAN.md.
 
 ## Key facts (verified; cite file:line in the kit)
 - _(fill in as research lands)_

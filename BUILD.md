@@ -14,7 +14,7 @@ A Zone Kit plain-mod plugin `ZoneBunker`.
 
 | File (under `Content/`) | Kind | Container | What it does |
 |---|---|---|---|
-| _(none yet)_ | | | |
+| `ZoneBunker.uasset` | GameFeatureData (editor generated) | Not cooked yet | Initial mod feature data, created when the tester selected `ZoneBunker` in the editor. |
 
 ## 3. Build from the committed source
 1. `powershell -File harness\tools\deploy_to_kit.ps1` (plugin + classifier lists into the kit).
