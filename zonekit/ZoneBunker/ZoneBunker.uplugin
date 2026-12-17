@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "",
+  "CreatedByURL": "",
+  "DocsURL": "",
+  "MarketplaceURL": "",
+  "SupportURL": "",
+  "FriendlyName": "ZoneBunker",
+  "Description": "An immersive underground player headquarters in the Zone.",
+  "Category": "Game Features",
+  "CreatedBy": "Japes-dev",
+  "EnabledByDefault": true,
+  "CanContainContent": true,
+  "ExplicitlyLoaded": true,
+  "BuiltInInitialFeatureState": "Registered",
+  "Mod": true
+}
